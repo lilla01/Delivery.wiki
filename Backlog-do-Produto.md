@@ -9,11 +9,11 @@
 |  US05 | Eu como dono gostaria de ter o controle dos gastos e do estoque.|0|
 |  US06 | Eu como dono gostaria de ter o controle do estoque.|0|
 |  US07| Eu como funcionário desejo consultar os pedidos . |0 |
-|  US07| Eu como funcionário desejo acompanhar o status dos pedidos . |0 |
-|  US08 | Eu como funcionário desejo vizualizar o local de entrega . |0 |
-|  US09| Eu como cliente gostaria vizualizar o cardapio. |0| 
-|  US010 | Eu como cliente gostaria de acompanhar o status do meu pedido. |0| 
-|  US011 | Eu como cliente gostaria de fazer avaliações. |0 |  
+|  US08 | Eu como funcionário desejo acompanhar o status dos pedidos . |0 |
+|  US09 | Eu como funcionário desejo vizualizar o local de entrega . |0 |
+|  US010 | Eu como cliente gostaria vizualizar o cardapio. |0| 
+|  US011 | Eu como cliente gostaria de acompanhar o status do meu pedido. |0| 
+|  US012 | Eu como cliente gostaria de fazer avaliações. |0 |  
 
 # Planejamento da Release
 ## Release 01 - Visualizar os todos pedidos realizados:
