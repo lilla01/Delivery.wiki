@@ -17,6 +17,7 @@
 
 # Planejamento da Release
 ## Release 01 - Visualizar os todos pedidos realizados:
+Data Início: xx-xx-2023. Data Fim: xx-xx-2023
 ### Histórias
 * US01 - Manter controle dos pedidos;
 * US02 - Manter controle dos gastos;
