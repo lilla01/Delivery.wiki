@@ -29,8 +29,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Problema | a dificuldade no controle gerenciamento |
 | ------------- | ------------- |
 | que afeta | os donos,os funcionarios, os clientes   |
-| cujo impacto é  |cancelametos de pedidos, esquecer pedidos, fechamento de caixa, tempo de entrega dos pedidos, |
-| e uma boa solução seria  |um controle dos pedidos,controle de caixa,tempo de entrega |
+| cujo impacto é  |atrasos de pedidos |
+| e uma boa solução seria  |um controle de pedidos |
 
 ## 2.3 Instrução de posição do produto
 
@@ -45,13 +45,16 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 3.1 Resumo da parte interessada
 | Nome  | Descrição |Responsabilidade |
 | ------------- | ------------- | ------------- |
-|Equipe de desenvolvimento  | Estudantes do Instituto Federal Campos Angical-PI da disciplina de APS | Desenvolver e Implementar o software  |
+|Equipe de desenvolvimento  | Estudantes do Instituto Federal Campos Angical-PI da disciplina de APS. | Desenvolver e Implementar o software.  |
 | Equipe de Gestão de Projeto  | Estudantes do Instituto Federal Campos Angical-PI  | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
-| Clientes  | clientes de Angical do Piauí | Disponibilizar informações sobre os clientes  |
+| Clientes  | clientes de Angical do Piauí | Disponibilizar informações sobre os clientes.  |
 
 ## 3.2 Principais necessidades da parte interessada
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Necessidade  | Prioridade| Interesses |Solução atual |Solução proposta |
+| ------------- | ------------- |------------- |------------- |------------- |
+| Gerenciamento | Alta  |Manter o controle diário de entrada/saída dos pedidos.  |Método manual e ineficiente, utilizando também o aplicativo Sr. Burguer.   |Exercer uma gerência mais eficiente da Hamburgueria com o auxílio de um software com maior confiabilidade que o sistema anterior.  |
+| Notificar os responsáveis.| Alta  |Informar os responsáveis sobre entrada/saída dos pedidos. |Os responsáveis possuem uma forma digital de acessar os pedidos,  recebem uma messagem pelo WhatsApp. |Os responsáveis receberão um messagem informando a entrada e saída dos pedidos, além de uma plataforma web para acessar o histórico dos clientes. |
+#  Visão geral do produto
+## Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos pedidos, existente na Hamburgueria. A aplicação vai fazer a identificação de cada cliente através do historico, dessa forma os respectivos responsáveis receberão uma messagem informando o horário de entrada e saída do pedidos. 
