@@ -15,12 +15,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## Descrições de Casos de Uso
 | Caso de Uso| Descrição|
 | ------------- | ------------- |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
-| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| UC01 - Clientes| Criar, alterar ou deletar um cliente. |
+| UC02 - Registrar entrada/saída |Registrar a hora de entrada e saída dos pedidos.  |
+| UC03 - Consultar pedidos|Procurar o histórico de um pedido.|
+| UC04 - Dar avaliação|Adicionar avaliação dos pedidos. |
+| UC05 - Registrar entrada/saída|Registrar a hora de entrada e saída dos pedidos.  |
+| UC06 - Visualizar número de pedidos|Visualizar o número de pedidos de realizado.  |
+| UC07- Registrar cancelamentos|Registrar o cancelamento de algum pedido . |
+| UC08 - Notificação|Registrar notificação de um pedido. |
+| UC09 - Fazer login|Registrar para ter acesso aos produtos. |
+
 
