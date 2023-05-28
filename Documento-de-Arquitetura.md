@@ -13,9 +13,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Funcionários  |Os funcionários vão ter acesso aos pedidos realizados e notificaram sua entrada e saída.|
 | Entregador | O entregador vai consulatar a lista de pedidos a serem entregues.  |
 ## Descrições de Casos de Uso
-| Ator  | Descrição |
-| Ator  | Descrição |
-| Ator  | Descrição |
-| Ator  | Descrição |
-| Ator  | Descrição |
-| Ator  | Descrição |
+| Caso de Uso| Descrição|
+| ------------- | ------------- |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+
