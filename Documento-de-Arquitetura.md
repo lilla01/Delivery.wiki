@@ -4,3 +4,18 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 #2. Visão dos Casos de Uso
+## Atores de Casos de Uso
+
+| Ator  | Descrição |
+| ------------- | ------------- |
+| Gerente  | O gerente irá manter os dados da hamburgeria, dos clientes e dos funcionarios. |
+| Clientes |O cliente podera ralizar seus pedidos e ver seu historico de pedidos.  |
+| Funcionários  |Os funcionários vão ter acesso aos pedidos realizados e notificaram sua entrada e saída.|
+| Entregador | O entregador vai consulatar a lista de pedidos a serem entregues.  |
+## Descrições de Casos de Uso
+| Ator  | Descrição |
+| Ator  | Descrição |
+| Ator  | Descrição |
+| Ator  | Descrição |
+| Ator  | Descrição |
+| Ator  | Descrição |
